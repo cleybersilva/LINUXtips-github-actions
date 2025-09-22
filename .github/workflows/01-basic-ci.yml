@@ -227,3 +227,4 @@ jobs:
           
           echo "Workflow concluído com sucesso!"
           echo "Badge será desbloqueado automaticamente se a aplicação estiver rodando"
+          
